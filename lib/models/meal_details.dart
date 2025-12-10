@@ -38,4 +38,6 @@ class MealDetail {
       ingredients: ingredients,
     );
   }
+
+
 }

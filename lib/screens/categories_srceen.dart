@@ -3,6 +3,9 @@ import '../models/category.dart';
 import '../services/api_service.dart';
 import '../widgets/category_widget.dart';
 import 'meal_screen_details.dart';
+import '../screens/favourites_screen.dart';
+import '../screens/profile.dart';
+
 
 class CategoriesScreen extends StatefulWidget {
   const CategoriesScreen({super.key});
@@ -63,6 +66,20 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
               );
             },
           ),
+          IconButton(
+            icon: const Icon(Icons.star),
+            tooltip: 'Favorites',
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (_) => const FavoritesScreen()),
+              );
+            },
+          ),
+          IconButton(onPressed: () =>
+              Navigator.of(context).push(MaterialPageRoute(builder: (BuildContext context) => ProfilePage())),
+              icon: Icon(Icons.person_outline, color: Colors.red.shade700)
+          )
         ],
       ),
 

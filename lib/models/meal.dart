@@ -16,4 +16,11 @@ class Meal {
       thumbnail: json['strMealThumb'],
     );
   }
+  Map<String, dynamic> toJson() {
+    return {
+      'id': id,
+      'name': name,
+      'thumbnail': thumbnail
+    };
+  }
 }

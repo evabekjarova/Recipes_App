@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "798334090120",
+    "project_id": "recipes-app-3a2b0",
+    "storage_bucket": "recipes-app-3a2b0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798334090120:android:5ab80d1a5ad212f46f183d",
+        "android_client_info": {
+          "package_name": "com.example.recipes_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZAW297_zsHH5WL7mBZpnCoGkTpWmJWMU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
